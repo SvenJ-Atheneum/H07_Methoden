@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="B7_1_EersteMethodenSchrijven/B7_1_EersteMethodenSchrijven.csproj" />
+  <Project Path="B7_2_HerbruikbareInvoermethoden/B7_2_HerbruikbareInvoermethoden.csproj" />
+  <Project Path="B7_3_MiniWiskundigeBibliotheek/B7_3_MiniWiskundigeBibliotheek.csproj" />
+  <Project Path="E7_1_RekenmachineMetMethoden/E7_1_RekenmachineMetMethoden.csproj" />
+  <Project Path="E7_2_GetalAnalyseMetNamedOptioneleParams/E7_2_GetalAnalyseMetNamedOptioneleParams.csproj" />
+  <Project Path="E7_3_TekstverwerkingMetMethoden/E7_3_TekstverwerkingMetMethoden.csproj" />
+  <Project Path="P7_1_ConsoleUtilitiesBibliotheek/P7_1_ConsoleUtilitiesBibliotheek.csproj" />
+  <Project Path="P7_2_OverloadingRapportageSysteem/P7_2_OverloadingRapportageSysteem.csproj" />
+</Solution>
